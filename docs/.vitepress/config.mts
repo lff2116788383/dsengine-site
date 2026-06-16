@@ -43,6 +43,7 @@ export default defineConfig({
       { text: '指南', link: '/guide/what-is-dsengine' },
       { text: 'Lua API', link: '/reference/lua-api' },
       { text: '文档索引', link: '/reference/' },
+      { text: '下载', link: '/download' },
       {
         text: '0.1.0-alpha',
         items: [

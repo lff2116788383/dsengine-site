@@ -13,6 +13,9 @@ hero:
       text: 快速开始
       link: /guide/getting-started
     - theme: alt
+      text: 下载
+      link: /download
+    - theme: alt
       text: 什么是 DSEngine
       link: /guide/what-is-dsengine
     - theme: alt

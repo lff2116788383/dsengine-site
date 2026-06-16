@@ -4,6 +4,9 @@
   "private": true,
   "description": "DSEngine official site and documentation index",
   "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",

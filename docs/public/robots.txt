@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 部署前请把下面的域名改成真实域名
+Sitemap: https://dsengine.example.com/sitemap.xml

@@ -3,19 +3,36 @@ import { defineConfig } from 'vitepress'
 // DSEngine 官网 + 文档索引
 // 部署：构建命令 `npm run docs:build`，产物目录 `docs/.vitepress/dist`
 // 在 Cloudflare Pages / Netlify / Vercel 上零配置即可托管（纯静态）。
+
+// ⚠️ 部署前请改成真实域名：用于 sitemap.xml 与 Open Graph 的绝对 URL。
+const HOSTNAME = 'https://dsengine.example.com'
+
 export default defineConfig({
   title: 'DSEngine',
   description: '跨平台 C++ 游戏引擎 —— 多后端渲染、ECS、Lua 脚本与一条龙工具链',
   lang: 'zh-CN',
   lastUpdated: true,
   cleanUrls: true,
-  ignoreDeadLinks: true,
+  // 关闭死链忽略：内部链接断了应在构建期失败，而不是被静默放过。
+  ignoreDeadLinks: false,
+
+  sitemap: {
+    hostname: HOSTNAME,
+  },
 
   head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }],
     ['meta', { name: 'theme-color', content: '#646cff' }],
-    ['meta', { name: 'og:type', content: 'website' }],
-    ['meta', { name: 'og:title', content: 'DSEngine · 跨平台 C++ 游戏引擎' }],
-    ['meta', { name: 'og:description', content: '多后端渲染、ECS、Lua 脚本与一条龙工具链' }],
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:site_name', content: 'DSEngine' }],
+    ['meta', { property: 'og:title', content: 'DSEngine · 跨平台 C++ 游戏引擎' }],
+    ['meta', { property: 'og:description', content: '多后端渲染、ECS、Lua 脚本与一条龙工具链' }],
+    ['meta', { property: 'og:image', content: `${HOSTNAME}/og.png` }],
+    ['meta', { property: 'og:url', content: HOSTNAME }],
+    ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+    ['meta', { name: 'twitter:title', content: 'DSEngine · 跨平台 C++ 游戏引擎' }],
+    ['meta', { name: 'twitter:description', content: '多后端渲染、ECS、Lua 脚本与一条龙工具链' }],
+    ['meta', { name: 'twitter:image', content: `${HOSTNAME}/og.png` }],
   ],
 
   themeConfig: {
@@ -24,6 +41,7 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       { text: '指南', link: '/guide/what-is-dsengine' },
+      { text: 'Lua API', link: '/reference/lua-api' },
       { text: '文档索引', link: '/reference/' },
       {
         text: '0.1.0-alpha',
@@ -65,6 +83,7 @@ export default defineConfig({
           text: '参考',
           items: [
             { text: '文档索引', link: '/reference/' },
+            { text: 'Lua API 参考', link: '/reference/lua-api' },
             { text: '功能特性一览', link: '/reference/features' },
             { text: '平台支持', link: '/reference/platforms' },
             { text: '路线图', link: '/reference/roadmap' },

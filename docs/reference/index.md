@@ -8,6 +8,7 @@ DSEngine 全部文档的导航中心。按你的目标快速跳转。
 - **马上跑起来** → [快速开始](/guide/getting-started)
 - **看懂它怎么搭的** → [整体架构](/guide/architecture)
 - **做一个游戏并分发** → [dse 命令行](/guide/cli) · [打包与分发](/guide/distribution)
+- **查 Lua 脚本接口** → [Lua API 参考](/reference/lua-api)
 
 ## 指南
 
@@ -26,6 +27,7 @@ DSEngine 全部文档的导航中心。按你的目标快速跳转。
 
 | 主题 | 说明 |
 | --- | --- |
+| [Lua API 参考](/reference/lua-api) | 全部 16 个顶层模块、862 个可见函数与逐字段访问器 |
 | [功能特性一览](/reference/features) | 按子系统罗列已具备的能力 |
 | [平台支持](/reference/platforms) | 各平台支持现状 |
 | [路线图](/reference/roadmap) | 收敛方向与计划中的工作 |

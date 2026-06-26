@@ -7,7 +7,7 @@ DSEngine 的发布产物托管在 **GitHub Releases**，下面的列表会自动
 import { ref, onMounted } from 'vue'
 
 // 发布产物来自引擎仓库的 GitHub Releases
-const REPO = 'lff2116388383/DSEngine'
+const REPO = 'lff2116788383/DSEngine'
 
 // 国内镜像（可选）：部署前把下面占位换成真实地址，留空则不显示镜像区块。
 // 约定：镜像目录下放与 GitHub 资产同名的文件，按 `${MIRROR_BASE}/${tag}/${assetName}` 取用。

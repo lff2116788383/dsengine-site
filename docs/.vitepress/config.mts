@@ -5,7 +5,7 @@ import { defineConfig } from 'vitepress'
 // 在 Cloudflare Pages / Netlify / Vercel 上零配置即可托管（纯静态）。
 
 // ⚠️ 部署前请改成真实域名：用于 sitemap.xml 与 Open Graph 的绝对 URL。
-const HOSTNAME = 'https://dsengine.example.com'
+const HOSTNAME = 'https://dsengine.dev'
 
 export default defineConfig({
   title: 'DSEngine',
@@ -22,7 +22,7 @@ export default defineConfig({
 
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }],
-    ['meta', { name: 'theme-color', content: '#646cff' }],
+    ['meta', { name: 'theme-color', content: '#6a7bff' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: 'DSEngine' }],
     ['meta', { property: 'og:title', content: 'DSEngine · 跨平台 C++ 游戏引擎' }],
@@ -42,11 +42,16 @@ export default defineConfig({
       { text: '首页', link: '/' },
       { text: '指南', link: '/guide/what-is-dsengine' },
       { text: 'Lua API', link: '/reference/lua-api' },
-      { text: '文档索引', link: '/reference/' },
+      { text: '展示', link: '/showcase/' },
+      { text: '博客', link: '/blog/' },
       { text: '下载', link: '/download' },
       {
-        text: '0.1.0-alpha',
+        text: '更多',
         items: [
+          { text: '引擎对比', link: '/reference/compare' },
+          { text: '常见问题', link: '/reference/faq' },
+          { text: '文档索引', link: '/reference/' },
+          { text: '关于', link: '/about/' },
           { text: '更新日志', link: '/reference/changelog' },
           { text: '路线图', link: '/reference/roadmap' },
         ],
@@ -66,9 +71,9 @@ export default defineConfig({
           text: '核心概念',
           items: [
             { text: '整体架构', link: '/guide/architecture' },
-            { text: '渲染（多后端 RHI）', link: '/guide/rendering' },
+            { text: '渲染（四后端 RHI）', link: '/guide/rendering' },
             { text: '脚本（Lua）', link: '/guide/scripting' },
-            { text: '物理', link: '/guide/physics' },
+            { text: '物理与 3D 玩法', link: '/guide/physics' },
           ],
         },
         {
@@ -86,6 +91,8 @@ export default defineConfig({
             { text: '文档索引', link: '/reference/' },
             { text: 'Lua API 参考', link: '/reference/lua-api' },
             { text: '功能特性一览', link: '/reference/features' },
+            { text: '引擎对比', link: '/reference/compare' },
+            { text: '常见问题', link: '/reference/faq' },
             { text: '平台支持', link: '/reference/platforms' },
             { text: '路线图', link: '/reference/roadmap' },
             { text: '更新日志', link: '/reference/changelog' },
@@ -118,7 +125,7 @@ export default defineConfig({
     darkModeSwitchLabel: '主题',
 
     footer: {
-      message: '基于 MIT 许可证发布（引擎本体）。第三方组件许可证见随包 THIRD_PARTY_LICENSES.md。',
+      message: '基于 Apache-2.0 许可证发布（引擎本体）。第三方组件许可证见随包 THIRD_PARTY_LICENSES.md。',
       copyright: 'Copyright © 2026 DSEngine',
     },
   },
